@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="68" height="34" viewBox="0 0 68 34" role="img" aria-label="C">
+  <rect x="0.75" y="0.75" width="66.5" height="32.5" rx="8" fill="#21222C" stroke="#44475A" stroke-width="1.2"/>
+  <g transform="translate(10, 7.5)">
+    <path d="M10 2.5 L16.2 6.1 V13.3 L10 16.9 L3.8 13.3 V6.1 Z" fill="none" stroke="#BD93F9" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="M12.6 7.5 A3.3 3.3 0 1 0 12.6 11.9" fill="none" stroke="#F8F8F2" stroke-width="1.9" stroke-linecap="round"/>
+  </g>
+  <text x="36" y="21.5" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#F8F8F2">C</text>
+</svg>

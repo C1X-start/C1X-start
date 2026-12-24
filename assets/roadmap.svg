@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 220" width="100%" role="img" aria-label="XTinghua Long-Term Learning Roadmap">
+  <defs>
+    <clipPath id="roadmap-clip">
+      <rect x="1" y="1" width="858" height="218" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+  </style>
+
+  <rect x="1" y="1" width="858" height="218" rx="12" fill="#282A36" stroke="#44475A" stroke-width="1.5"/>
+
+  <g clip-path="url(#roadmap-clip)">
+    <!-- Root Node -->
+    <rect x="295" y="16" width="270" height="32" rx="8" fill="#21222C" stroke="#BD93F9" stroke-width="1.3"/>
+    <text x="430" y="36" class="mono" font-size="12.5" font-weight="600" fill="#F8F8F2" text-anchor="middle">
+      <tspan fill="#BD93F9">XTinghua</tspan>
+      <tspan fill="#6272A4"> // </tspan>
+      <tspan fill="#F1FA8C">First Principles</tspan>
+    </text>
+
+    <!-- Connector Lines -->
+    <g stroke="#44475A" stroke-width="1.5" fill="none">
+      <path d="M 430 48 L 430 64"/>
+      <path d="M 116 64 L 744 64"/>
+      <path d="M 116 64 L 116 82"/>
+      <path d="M 325 64 L 325 82"/>
+      <path d="M 535 64 L 535 82"/>
+      <path d="M 744 64 L 744 82"/>
+    </g>
+
+    <!-- Pillar 1: Mathematics for AI -->
+    <g transform="translate(20, 82)">
+      <rect x="0" y="0" width="192" height="118" rx="10" fill="#21222C" stroke="#44475A" stroke-width="1.2"/>
+      <rect x="0" y="0" width="192" height="4" rx="2" fill="#BD93F9"/>
+      <text x="16" y="28" class="mono" font-size="11" fill="#BD93F9">01 // FOUNDATION</text>
+      <text x="16" y="50" class="sans" font-size="15" font-weight="700" fill="#F8F8F2">Mathematics for AI</text>
+      <line x1="16" y1="62" x2="176" y2="62" stroke="#44475A" stroke-width="1"/>
+      <text x="16" y="81" class="mono" font-size="12" fill="#F8F8F2">· Linear Algebra</text>
+      <text x="16" y="100" class="mono" font-size="12" fill="#F8F8F2">· Calculus &amp; Probability</text>
+    </g>
+
+    <!-- Pillar 2: Machine Learning -->
+    <g transform="translate(229, 82)">
+      <rect x="0" y="0" width="192" height="118" rx="10" fill="#21222C" stroke="#44475A" stroke-width="1.2"/>
+      <rect x="0" y="0" width="192" height="4" rx="2" fill="#50FA7B"/>
+      <text x="16" y="28" class="mono" font-size="11" fill="#50FA7B">02 // MODELING</text>
+      <text x="16" y="50" class="sans" font-size="15" font-weight="700" fill="#F8F8F2">Machine Learning</text>
+      <line x1="16" y1="62" x2="176" y2="62" stroke="#44475A" stroke-width="1"/>
+      <text x="16" y="81" class="mono" font-size="12" fill="#F8F8F2">· Statistical Learning</text>
+      <text x="16" y="100" class="mono" font-size="12" fill="#F8F8F2">· Data Pipelines &amp; Eval</text>
+    </g>
+
+    <!-- Pillar 3: Large Language Models -->
+    <g transform="translate(439, 82)">
+      <rect x="0" y="0" width="192" height="118" rx="10" fill="#21222C" stroke="#44475A" stroke-width="1.2"/>
+      <rect x="0" y="0" width="192" height="4" rx="2" fill="#FF79C6"/>
+      <text x="16" y="28" class="mono" font-size="11" fill="#FF79C6">03 // RESEARCH</text>
+      <text x="16" y="50" class="sans" font-size="15" font-weight="700" fill="#F8F8F2">Large Language Models</text>
+      <line x1="16" y1="62" x2="176" y2="62" stroke="#44475A" stroke-width="1"/>
+      <text x="16" y="81" class="mono" font-size="12" fill="#F8F8F2">· Semantic Correctness</text>
+      <text x="16" y="100" class="mono" font-size="12" fill="#F8F8F2">· Confidence Calibration</text>
+    </g>
+
+    <!-- Pillar 4: Software Engineering -->
+    <g transform="translate(648, 82)">
+      <rect x="0" y="0" width="192" height="118" rx="10" fill="#21222C" stroke="#44475A" stroke-width="1.2"/>
+      <rect x="0" y="0" width="192" height="4" rx="2" fill="#FFB86C"/>
+      <text x="16" y="28" class="mono" font-size="11" fill="#FFB86C">04 // SYSTEMS</text>
+      <text x="16" y="50" class="sans" font-size="15" font-weight="700" fill="#F8F8F2">Software Engineering</text>
+      <line x1="16" y1="62" x2="176" y2="62" stroke="#44475A" stroke-width="1"/>
+      <text x="16" y="81" class="mono" font-size="12" fill="#F8F8F2">· OOP &amp; Clean Modules</text>
+      <text x="16" y="100" class="mono" font-size="12" fill="#F8F8F2">· Automated Testing</text>
+    </g>
+  </g>
+</svg>

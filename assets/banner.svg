@@ -1,0 +1,247 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" width="100%" role="img" aria-label="XTinghua — Python &amp; AI Engineering Portfolio Banner">
+  <defs>
+    <clipPath id="window-clip">
+      <rect x="1" y="1" width="898" height="328" rx="14"/>
+    </clipPath>
+    <filter id="glow-purple" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#BD93F9"/>
+      <stop offset="55%" stop-color="#FF79C6"/>
+      <stop offset="100%" stop-color="#50FA7B"/>
+    </linearGradient>
+    <linearGradient id="edge-active" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#BD93F9" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#FF79C6" stop-opacity="0.75"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes typeReveal {
+      0% { width: 0; }
+      100% { width: 325px; }
+    }
+    @keyframes pulseNode {
+      0%, 100% { opacity: 0.28; transform: scale(1); }
+      50% { opacity: 0.72; transform: scale(1.18); }
+    }
+    .cursor-blink { animation: blink 1.1s step-end infinite; }
+    .pulse-1 { animation: pulseNode 3.2s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
+    .pulse-2 { animation: pulseNode 3.2s ease-in-out 0.9s infinite; transform-origin: center; transform-box: fill-box; }
+    .pulse-3 { animation: pulseNode 3.2s ease-in-out 1.8s infinite; transform-origin: center; transform-box: fill-box; }
+  </style>
+
+  <!-- Main Editor Window -->
+  <rect x="1" y="1" width="898" height="328" rx="14" fill="#282A36" stroke="#44475A" stroke-width="1.5"/>
+
+  <g clip-path="url(#window-clip)">
+    <!-- Subtle Engineering Grid -->
+    <g stroke="#44475A" stroke-width="0.6" opacity="0.22">
+      <line x1="58" y1="40" x2="58" y2="304"/>
+      <line x1="180" y1="40" x2="180" y2="304"/>
+      <line x1="300" y1="40" x2="300" y2="304"/>
+      <line x1="420" y1="40" x2="420" y2="304"/>
+      <line x1="540" y1="40" x2="540" y2="304"/>
+      <line x1="0" y1="106" x2="900" y2="106"/>
+      <line x1="0" y1="172" x2="900" y2="172"/>
+      <line x1="0" y1="238" x2="900" y2="238"/>
+    </g>
+
+    <!-- Title Bar -->
+    <rect x="0" y="0" width="900" height="40" fill="#21222C"/>
+    <line x1="0" y1="40" x2="900" y2="40" stroke="#44475A" stroke-width="1"/>
+
+    <!-- Window Control Dots -->
+    <circle cx="24" cy="20" r="5.5" fill="#FF5555"/>
+    <circle cx="43" cy="20" r="5.5" fill="#FFB86C"/>
+    <circle cx="62" cy="20" r="5.5" fill="#50FA7B"/>
+
+    <!-- Active Tab: XTinghua.py -->
+    <rect x="86" y="6" width="144" height="35" rx="6" fill="#282A36"/>
+    <rect x="86" y="6" width="144" height="2" rx="1" fill="#FF79C6"/>
+    <!-- Minimal Python Icon -->
+    <g transform="translate(101, 15)">
+      <path d="M6.5 0C3.5 0 3.7 1.3 3.7 1.3V3h3v.6H2.4S0 3.3 0 6.5s2.1 3.1 2.1 3.1h1.2V8s-.1-2.1 2.1-2.1h3.2s1.8 0 1.8-1.7V1.8S10.7 0 6.5 0zm-1.6 1a.6.6 0 1 1 0 1.2.6.6 0 0 1 0-1.2z" fill="#BD93F9"/>
+      <path d="M6.7 13c3 0 2.8-1.3 2.8-1.3V10h-3v-.6h4.3s2.4.3 2.4-2.9-2.1-3.1-2.1-3.1H9.9V5s.1 2.1-2.1 2.1H4.6S2.8 7.1 2.8 8.8v2.4S2.5 13 6.7 13zm1.6-1a.6.6 0 1 1 0-1.2.6.6 0 0 1 0 1.2z" fill="#F1FA8C"/>
+    </g>
+    <text x="122" y="27" class="mono" font-size="12.5" font-weight="600" fill="#F8F8F2">XTinghua.py</text>
+
+    <!-- Inactive Tab -->
+    <text x="252" y="26" class="mono" font-size="12" fill="#6272A4">first_principles.py</text>
+
+    <!-- Top Right Branch Tag -->
+    <g transform="translate(764, 10)">
+      <rect x="0" y="0" width="116" height="22" rx="6" fill="#282A36" stroke="#44475A" stroke-width="1"/>
+      <circle cx="13" cy="11" r="3" fill="#50FA7B"/>
+      <text x="24" y="15" class="mono" font-size="11"><tspan fill="#BD93F9">git:(</tspan><tspan fill="#50FA7B" font-weight="600">main</tspan><tspan fill="#BD93F9">)</tspan></text>
+    </g>
+
+    <!-- Editor Gutter Line Numbers -->
+    <g class="mono" font-size="11.5" fill="#6272A4" opacity="0.72" text-anchor="end">
+      <text x="42" y="75">01</text>
+      <text x="42" y="100">02</text>
+      <text x="42" y="138">03</text>
+      <text x="42" y="172">04</text>
+      <text x="42" y="206">05</text>
+      <text x="42" y="238">06</text>
+      <text x="42" y="263">07</text>
+      <text x="42" y="288">08</text>
+    </g>
+
+    <!-- Code + Brand Block -->
+    <text x="74" y="75" class="mono" font-size="13" font-style="italic" fill="#6272A4"># Exploring intelligence from first principles.</text>
+
+    <text x="74" y="100" class="mono" font-size="13.5"><tspan fill="#FF79C6" font-weight="600">class</tspan><tspan fill="#50FA7B" font-weight="700"> XTinghua</tspan><tspan fill="#F8F8F2">(</tspan><tspan fill="#FFB86C" font-style="italic">AI_Portfolio</tspan><tspan fill="#F8F8F2">):</tspan></text>
+
+    <!-- Large Brand Name -->
+    <text x="74" y="168" class="sans" font-size="56" font-weight="800" letter-spacing="-1.5" fill="#F8F8F2">XTinghua</text>
+    <!-- Blinking Dracula Block Cursor -->
+    <rect x="339" y="126" width="11" height="44" rx="2" fill="#FF79C6" class="cursor-blink"/>
+    <!-- Syntax Accent Underline -->
+    <rect x="74" y="182" width="276" height="3.5" rx="1.75" fill="url(#accent-line)"/>
+
+    <!-- Slogan & Metadata as Python Code -->
+    <text x="74" y="216" class="mono" font-size="14"><tspan fill="#F8F8F2">motto </tspan><tspan fill="#FF79C6">=</tspan><tspan fill="#F1FA8C"> "Learn. Build. Experiment."</tspan></text>
+
+    <text x="74" y="244" class="mono" font-size="13"><tspan fill="#F8F8F2">stack </tspan><tspan fill="#FF79C6">=</tspan><tspan fill="#F8F8F2"> [</tspan><tspan fill="#F1FA8C">"AI"</tspan><tspan fill="#F8F8F2">, </tspan><tspan fill="#F1FA8C">"LLMs"</tspan><tspan fill="#F8F8F2">, </tspan><tspan fill="#F1FA8C">"ML"</tspan><tspan fill="#F8F8F2">, </tspan><tspan fill="#F1FA8C">"Math"</tspan><tspan fill="#F8F8F2">, </tspan><tspan fill="#F1FA8C">"IoT"</tspan><tspan fill="#F8F8F2">]</tspan></text>
+
+    <!-- Typewriter REPL Line -->
+    <clipPath id="repl-clip">
+      <rect x="74" y="256" width="440" height="32">
+        <animate attributeName="width" values="0;440;440;0" keyTimes="0;0.35;0.92;1" dur="7s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <g clip-path="url(#repl-clip)">
+      <text x="74" y="276" class="mono" font-size="12.5"><tspan fill="#50FA7B" font-weight="700">&gt;&gt;&gt; </tspan><tspan fill="#BD93F9">C1X_start</tspan><tspan fill="#F8F8F2">.</tspan><tspan fill="#50FA7B">build</tspan><tspan fill="#F8F8F2">(</tspan><tspan fill="#FFB86C">cqupt</tspan><tspan fill="#F8F8F2">=</tspan><tspan fill="#BD93F9">True</tspan><tspan fill="#F8F8F2">)</tspan></text>
+    </g>
+
+    <!-- Right Panel: Abstract Neural Network Graph -->
+    <rect x="562" y="56" width="318" height="232" rx="10" fill="#21222C" stroke="#44475A" stroke-width="1"/>
+    <text x="578" y="77" class="mono" font-size="11" fill="#6272A4"># neural_graph.forward()</text>
+    <text x="864" y="77" class="mono" font-size="10.5" fill="#BD93F9" text-anchor="end">4-layer</text>
+
+    <!-- Neural Connections (Base Layer) -->
+    <g stroke="#44475A" stroke-width="1.2" opacity="0.85">
+      <!-- L1 (x=606: y=118, 174, 230) -> L2 (x=682: y=102, 150, 198, 246) -->
+      <line x1="606" y1="118" x2="682" y2="102"/>
+      <line x1="606" y1="118" x2="682" y2="150"/>
+      <line x1="606" y1="118" x2="682" y2="198"/>
+      <line x1="606" y1="174" x2="682" y2="102"/>
+      <line x1="606" y1="174" x2="682" y2="150"/>
+      <line x1="606" y1="174" x2="682" y2="198"/>
+      <line x1="606" y1="174" x2="682" y2="246"/>
+      <line x1="606" y1="230" x2="682" y2="150"/>
+      <line x1="606" y1="230" x2="682" y2="198"/>
+      <line x1="606" y1="230" x2="682" y2="246"/>
+
+      <!-- L2 -> L3 (x=762: y=124, 174, 224) -->
+      <line x1="682" y1="102" x2="762" y2="124"/>
+      <line x1="682" y1="102" x2="762" y2="174"/>
+      <line x1="682" y1="150" x2="762" y2="124"/>
+      <line x1="682" y1="150" x2="762" y2="174"/>
+      <line x1="682" y1="150" x2="762" y2="224"/>
+      <line x1="682" y1="198" x2="762" y2="124"/>
+      <line x1="682" y1="198" x2="762" y2="174"/>
+      <line x1="682" y1="198" x2="762" y2="224"/>
+      <line x1="682" y1="246" x2="762" y2="174"/>
+      <line x1="682" y1="246" x2="762" y2="224"/>
+
+      <!-- L3 -> L4 (x=836: y=146, 202) -->
+      <line x1="762" y1="124" x2="836" y2="146"/>
+      <line x1="762" y1="124" x2="836" y2="202"/>
+      <line x1="762" y1="174" x2="836" y2="146"/>
+      <line x1="762" y1="174" x2="836" y2="202"/>
+      <line x1="762" y1="224" x2="836" y2="146"/>
+      <line x1="762" y1="224" x2="836" y2="202"/>
+    </g>
+
+    <!-- Highlighted Pathways -->
+    <g fill="none" stroke-width="1.8" opacity="0.85">
+      <path id="sig-path-1" d="M 606 118 L 682 150 L 762 124 L 836 146" stroke="url(#edge-active)"/>
+      <path id="sig-path-2" d="M 606 174 L 682 198 L 762 174 L 836 202" stroke="#BD93F9" stroke-opacity="0.7"/>
+      <path id="sig-path-3" d="M 606 230 L 682 150 L 762 224 L 836 146" stroke="#50FA7B" stroke-opacity="0.55"/>
+    </g>
+
+    <!-- Animated Signal Pulses -->
+    <circle r="3.4" fill="#FF79C6" filter="url(#glow-purple)">
+      <animateMotion dur="3.6s" repeatCount="indefinite">
+        <mpath href="#sig-path-1"/>
+      </animateMotion>
+    </circle>
+    <circle r="3.2" fill="#BD93F9" filter="url(#glow-purple)">
+      <animateMotion dur="4.2s" begin="1.1s" repeatCount="indefinite">
+        <mpath href="#sig-path-2"/>
+      </animateMotion>
+    </circle>
+    <circle r="3" fill="#50FA7B" filter="url(#glow-purple)">
+      <animateMotion dur="3.9s" begin="2.0s" repeatCount="indefinite">
+        <mpath href="#sig-path-3"/>
+      </animateMotion>
+    </circle>
+
+    <!-- Neural Nodes: Layer 1 (Input - Purple) -->
+    <g>
+      <circle cx="606" cy="118" r="11" fill="#BD93F9" class="pulse-1"/>
+      <circle cx="606" cy="118" r="6" fill="#282A36" stroke="#BD93F9" stroke-width="2.2"/>
+      <circle cx="606" cy="174" r="11" fill="#BD93F9" class="pulse-2"/>
+      <circle cx="606" cy="174" r="6" fill="#282A36" stroke="#BD93F9" stroke-width="2.2"/>
+      <circle cx="606" cy="230" r="11" fill="#BD93F9" class="pulse-3"/>
+      <circle cx="606" cy="230" r="6" fill="#282A36" stroke="#BD93F9" stroke-width="2.2"/>
+    </g>
+
+    <!-- Layer 2 (Hidden 1 - Pink/Purple) -->
+    <g>
+      <circle cx="682" cy="102" r="6" fill="#282A36" stroke="#6272A4" stroke-width="2"/>
+      <circle cx="682" cy="150" r="12" fill="#FF79C6" class="pulse-2"/>
+      <circle cx="682" cy="150" r="6.5" fill="#282A36" stroke="#FF79C6" stroke-width="2.2"/>
+      <circle cx="682" cy="198" r="12" fill="#BD93F9" class="pulse-3"/>
+      <circle cx="682" cy="198" r="6.5" fill="#282A36" stroke="#BD93F9" stroke-width="2.2"/>
+      <circle cx="682" cy="246" r="6" fill="#282A36" stroke="#6272A4" stroke-width="2"/>
+    </g>
+
+    <!-- Layer 3 (Hidden 2 - Pink/Yellow) -->
+    <g>
+      <circle cx="762" cy="124" r="11" fill="#FF79C6" class="pulse-1"/>
+      <circle cx="762" cy="124" r="6.5" fill="#282A36" stroke="#FF79C6" stroke-width="2.2"/>
+      <circle cx="762" cy="174" r="11" fill="#F1FA8C" class="pulse-2"/>
+      <circle cx="762" cy="174" r="6.5" fill="#282A36" stroke="#F1FA8C" stroke-width="2.2"/>
+      <circle cx="762" cy="224" r="11" fill="#50FA7B" class="pulse-3"/>
+      <circle cx="762" cy="224" r="6.5" fill="#282A36" stroke="#50FA7B" stroke-width="2.2"/>
+    </g>
+
+    <!-- Layer 4 (Output - Green/Pink) -->
+    <g>
+      <circle cx="836" cy="146" r="13" fill="#50FA7B" class="pulse-1"/>
+      <circle cx="836" cy="146" r="7" fill="#282A36" stroke="#50FA7B" stroke-width="2.4"/>
+      <circle cx="836" cy="202" r="13" fill="#FF79C6" class="pulse-2"/>
+      <circle cx="836" cy="202" r="7" fill="#282A36" stroke="#FF79C6" stroke-width="2.4"/>
+    </g>
+
+    <!-- Layer Labels inside Graph -->
+    <g class="mono" font-size="9.5" fill="#6272A4" text-anchor="middle">
+      <text x="606" y="274">in</text>
+      <text x="682" y="274">h1</text>
+      <text x="762" y="274">h2</text>
+      <text x="836" y="274">out</text>
+    </g>
+
+    <!-- Bottom Status Bar -->
+    <rect x="0" y="304" width="900" height="26" fill="#21222C"/>
+    <line x1="0" y1="304" x2="900" y2="304" stroke="#44475A" stroke-width="1"/>
+    <circle cx="20" cy="317" r="3.5" fill="#50FA7B"/>
+    <text x="31" y="321" class="mono" font-size="11" fill="#F8F8F2">Python 3.12</text>
+    <text x="122" y="321" class="mono" font-size="11" fill="#6272A4">CQUPT · IoT Engineering · Freshman</text>
+    <text x="880" y="321" class="mono" font-size="11" fill="#BD93F9" text-anchor="end">Ln 8, Col 32   UTF-8   Dracula</text>
+  </g>
+</svg>

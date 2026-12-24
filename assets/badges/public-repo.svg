@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="22" viewBox="0 0 104 22" role="img" aria-label="Public Repo">
+  <rect x="0.5" y="0.5" width="103" height="21" rx="6" fill="#21222C" stroke="#44475A" stroke-width="1"/>
+  <circle cx="12" cy="11" r="3.2" fill="#50FA7B"></circle>
+  <text x="21" y="14.8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#50FA7B">Public Repo</text>
+</svg>

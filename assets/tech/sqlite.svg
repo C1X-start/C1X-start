@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="34" viewBox="0 0 104 34" role="img" aria-label="SQLite">
+  <rect x="0.75" y="0.75" width="102.5" height="32.5" rx="8" fill="#21222C" stroke="#44475A" stroke-width="1.2"/>
+  <g transform="translate(10, 7.5)">
+    <rect x="3" y="3" width="14" height="14" rx="3" fill="#282A36" stroke="#BD93F9" stroke-width="1.6"/>
+        <path d="M6.5 6.8 H13.5 M6.5 10 H11.5 M6.5 13.2 H13.5" stroke="#50FA7B" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <text x="36" y="21.5" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#F8F8F2">SQLite</text>
+</svg>
